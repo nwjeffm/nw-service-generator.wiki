@@ -16,7 +16,22 @@ This package allows you to generate Services in a breeze.
 #### Step 3: Publish the configuration file
 `php artisan vendor:publish`
 
-A file named _repository.php_ will be generated inside your config directory. It contains the directory name for your Services and Repositories.
+A _repository.php_ will be generated inside your config directory. It contains the directory name for your Services and Repositories.
+***
+### Sample usage:
+
+`php artisan make:repository User`
+
+This will generate a Users service file
+
+### Available options:
+
+`--dir={Users}`
+
+`--i`
+
+`--interface={Users}`
+
 
 
 
