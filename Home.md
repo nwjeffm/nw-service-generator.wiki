@@ -5,9 +5,9 @@ This package allows you to generate Services in a breeze.
 ### Requirements:
 + Laravel >= 5.3
 
-### Usage:
 ***
-#### Step 1: Install using Composer
+### Installation:
+#### Step 1: Composer
 `composer require "nwjeffm/nw-repository-generator:1.1.x-dev"`
 
 #### Step 2: Add the Service Provider
@@ -16,7 +16,7 @@ This package allows you to generate Services in a breeze.
 #### Step 3: Publish the configuration file
 `php artisan vendor:publish`
 
-A _repository.php_ will be generated inside your config directory. It contains the directory name for your Services and Repositories.
+This will add a _repository.php_ file inside the app directory.
 ***
 ### Sample usage:
 
