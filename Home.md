@@ -7,9 +7,15 @@ This package allows you to generate Services in a breeze.
 
 ### Usage:
 ***
-#### Step 1: Install using Composer:
-`composer require nwjeffm/nw-service-generator dev-master`
+#### Step 1: Install using Composer
+`composer require "nwjeffm/nw-service-generator:v1.x-dev"`
 
+#### Step 2: Add the Service Provider
+`NWJeffM\Generators\GeneratorsServiceProvider::class`
+
+#### Step 3: Publish the configuration file
+`php artisan vendor:publish`
+This will generate a repository.php file that contains the directory name of your Services.
 
 
 
