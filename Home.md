@@ -28,15 +28,15 @@ This will generate a Users service file
 
 `--dir=`
 
-Creates the service file inside a directory
+Create the service file inside a directory
 
 `--i`
 
-Create an interface file
+Create a service with interface file
 
 `--interface=`
 
-Create an interface file with custom name
+Create a service with custom interface file name
 
 
 
