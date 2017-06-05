@@ -8,7 +8,7 @@ This package allows you to generate Services in a breeze.
 ### Usage:
 ***
 #### Step 1: Install using Composer
-`composer require "nwjeffm/nw-repository-generator:1.1"`
+`composer require "nwjeffm/nw-repository-generator:1.1.x-dev"`
 
 #### Step 2: Add the Service Provider
 `NWJeffM\Generators\GeneratorsServiceProvider::class`
