@@ -27,10 +27,13 @@ This will generate a Users service file
 ### Available options:
 
 `--dir={Users}`
+Creates the Users service file inside a User directory
 
 `--i`
+Create an interface file
 
 `--interface={Users}`
+Create an interface file with custom name
 
 
 
